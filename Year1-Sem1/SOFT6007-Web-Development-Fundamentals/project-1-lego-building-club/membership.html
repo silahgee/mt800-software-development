@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en-IE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Membership Information and Request - LEGO Building Club | CIT</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <!-- https://www.iconspedia.com/icon/lego-icon-45573.html -->
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>CIT LEGO Building Club</h1>
+        <p>The CIT LEGO Building Club's website. Join today and start building LEGOs with us!</p>
+        <nav>
+          <a href="./index.html">Home</a>
+          <a href="./events.html">Events and Schedules</a>
+          <a href="./membership.html" class="active">Membership Information</a>
+          <a href="./contact-us.html">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <h2>Membership Information</h2>
+
+      <p>You can apply here to join our club and get a membership.</p>
+
+      <form action="https://webdevcit.com/displayvalues.php" method="post">
+        <div class="form-control">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="form-control">
+          <label for="email">Email address:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-control">
+          <label for="tel">Contact number:</label>
+          <input type="tel" id="tel" name="tel" required />
+        </div>
+        <div class="form-control">
+          <label for="contact-method"> Preferred method of contact: </label>
+          <select name="contact-method" id="contact-method" required>
+            <option value="" disabled selected>Select preferred contact method</option>
+            <option value="email">Email</option>
+            <option value="zoom">Zoom</option>
+            <option value="skype">Skype</option>
+            <option value="whatsapp">WhatsApp</option>
+            <option value="viber">Viber</option>
+          </select>
+        </div>
+        <div class="form-control">
+          <label for="dob">Date of birth:</label>
+          <input type="date" name="dob" id="dob" required />
+        </div>
+        <div class="form-control">
+          <div>Level of experience in LEGO:</div>
+          <div>
+            <label for="novice">
+              <input type="radio" name="level" id="novice" value="novice" />
+              Novice
+            </label>
+            <label for="competent">
+              <input type="radio" name="level" id="competent" value="competent" />
+              Competent
+            </label>
+            <label for="expert">
+              <input type="radio" name="level" id="expert" value="expert" />
+              Expert
+            </label>
+          </div>
+        </div>
+        <div class="form-control">
+          <label for="special-requests">Preference of LEGO sets:</label>
+          <select name="special-requests" id="special-requests" multiple>
+            <optgroup label="LEGO sets">
+              <option value="lego-city-set">LEGO City</option>
+              <option value="technic-set">Technic</option>
+              <option value="star-wars-set">Star Wars</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="form-control">
+          Competitions:
+          <label for="competitions">
+            <input type="checkbox" name="competitions" id="competitions" />
+            I am interested in taking part in competitions.
+          </label>
+        </div>
+        <div class="buttons">
+          <button type="submit" id="submit">Submit</button>
+          <button type="reset" id="cancel">Cancel</button>
+        </div>
+      </form>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div>
+          <small>
+            &copy; 2020 LEGO Building Club -
+            <em>Cork Institute of Technology</em>
+          </small>
+        </div>
+        <div>
+          <div>
+            <small>
+              Made by
+              <a href="mailto:patrik.szilagyi@mycit.ie"> patrik.szilagyi@mycit.ie </a>
+            </small>
+          </div>
+          <div>
+            <small> Web Development Fundamentals Project </small>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
