@@ -6,7 +6,7 @@
 
 As a result of Covid-19 restrictions on various activities throughout society, many people are returning to Lego building as an activity to keep busy during lockdown. There is great interest among CIT students to share their appreciation of Lego and you are asked to create a website for this new club.
 
-### The website should consist of
+## The website should consist of
 
 - **Homepage**
   - Welcome visitor and introduce visitor to the website
@@ -42,7 +42,7 @@ As a result of Covid-19 restrictions on various activities throughout society, m
   - **Twitter** feed to a relevant Twitter account
   - List of Frequently Asked Questions.
 
-### Requirements
+## Requirements
 
 1. All content must be marked up using HTML5.
 2. All text must be your own.
@@ -64,8 +64,6 @@ As a result of Covid-19 restrictions on various activities throughout society, m
 Create a zip file of the folder containing your HTML pages, CSS file, and all
 images required for your website, and upload it through Canvas.
 
----
-
-#### SOFT6007 - Web Development
-
-##### Richard Szilagyi, 2020
+<p align="center">
+    <h5>Richard Szilagyi, 2020</h5>
+</p>
