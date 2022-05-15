@@ -1,3 +1,9 @@
+/*  
+    Richard Szilagyi
+    SOFT7019 C Programming Module
+    Assignment 2 Snakes and Ladders
+*/
+
 #include <stdlib.h>
 #include <stdio.h>
 #include <string.h>
